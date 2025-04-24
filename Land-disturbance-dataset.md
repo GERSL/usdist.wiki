@@ -1,0 +1,1 @@
+This land disturbance dataset provides detailed information on disturbances between 1988 and 2022, with Landsat ARD tiles.
