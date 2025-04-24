@@ -1,0 +1,1 @@
+Definition of the land disturbance causal agent classes. The first disturbance over time was identified if multiple disturbances occurred within one year, and only the disturbance that caused lasting (>6 months) ecological impacts was mapped.
