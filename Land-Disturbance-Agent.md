@@ -15,6 +15,6 @@ We define the land disturbance causal agent classes as described below. The firs
 | Natural vegetation succession | Land cover changes driven by natural biological community progression (e.g., grass to shrub to forest) over time. |
 | Climate variability        | Short-term variations in climate patterns (e.g., months, seasons, or years). |
 | Variation in water quality | Variations in water's chemical, physical, or biological parameters (e.g., pH, temperature, contamination). |
-| False-positive change      | Misclassified changes due to spectral anomalies or noise not associated with actual land cover change. |
+| False-positive change      | Misclassified changes due to spectral anomalies or noise not associated with actual land cover change, such as those introduced by clouds, shadows, or the change detection algorithm. |
 | Isolated disturbance       | Disturbance smaller than the minimum mapping unit, i.e., less than four Landsat pixels. |
 | Stable                     | No change in land cover or spectral values over time in satellite data. |
